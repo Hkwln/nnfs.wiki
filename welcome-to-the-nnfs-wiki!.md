@@ -14,5 +14,5 @@ Here is a simple description of the fully_connected_layer.py
 Here is a simple description on how the loss works in my network
 ## 6. mnist_nn_fc.py
 Here is a simple description of where all comes together in my network
-## 1. network.py
+## 7. network.py
 Here the is the network construction kit to build the network in mnist_fc.py

@@ -1,5 +1,7 @@
 # **Welcome to the nnfs wiki!**
+
 Here is a simple description what everything does in the nnfs:
+
 
 ## 1. activation_layer.py
 Here is a simple description of the activation layer
